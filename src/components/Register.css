@@ -1,0 +1,211 @@
+.register-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  padding: 20px 0;
+}
+
+.register-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(135deg, var(--navy-blue) 0%, var(--navy-light) 50%, var(--navy-dark) 100%);
+  z-index: -2;
+}
+
+.navy-pattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: 
+    radial-gradient(circle at 25% 25%, rgba(255, 215, 0, 0.1) 2px, transparent 2px),
+    radial-gradient(circle at 75% 75%, rgba(255, 215, 0, 0.1) 2px, transparent 2px);
+  background-size: 50px 50px;
+  z-index: -1;
+}
+
+.register-content {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  z-index: 1;
+}
+
+.register-header {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--white);
+}
+
+.navy-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+
+.anchor-icon {
+  font-size: 48px;
+  color: var(--gold);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.navy-logo h1 {
+  font-size: 36px;
+  font-weight: 700;
+  margin: 0;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.register-subtitle {
+  font-size: 18px;
+  font-weight: 300;
+  margin: 0;
+  opacity: 0.9;
+}
+
+.register-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+.register-card h2 {
+  color: var(--navy-dark);
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.register-description {
+  color: var(--gray);
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.register-form {
+  margin-bottom: 30px;
+}
+
+.role-description {
+  font-size: 14px;
+  color: var(--gray);
+  margin-top: 5px;
+  font-style: italic;
+}
+
+.password-input-container {
+  position: relative;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: var(--gray);
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.password-toggle:hover {
+  color: var(--navy-blue);
+}
+
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 10px;
+}
+
+.register-footer {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #e1e5e9;
+}
+
+.register-footer p {
+  margin-bottom: 15px;
+  color: var(--gray);
+}
+
+.link-primary {
+  color: var(--navy-blue);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.link-primary:hover {
+  text-decoration: underline;
+}
+
+.register-footer-text {
+  text-align: center;
+  margin-top: 30px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+}
+
+.register-footer-text p {
+  margin: 5px 0;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .register-content {
+    padding: 15px;
+  }
+  
+  .navy-logo h1 {
+    font-size: 28px;
+  }
+  
+  .anchor-icon {
+    font-size: 36px;
+  }
+  
+  .register-card {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .navy-logo {
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .navy-logo h1 {
+    font-size: 24px;
+  }
+  
+  .anchor-icon {
+    font-size: 32px;
+  }
+  
+  .register-container {
+    padding: 10px 0;
+  }
+} 
